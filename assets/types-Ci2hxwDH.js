@@ -1,0 +1,1 @@
+var e=[{id:`eloiza`,name:`Profissional 1`,color:`#c9a227`},{id:`lavinia`,name:`Profissional 2`,color:`#b5651d`}];export{e as t};
